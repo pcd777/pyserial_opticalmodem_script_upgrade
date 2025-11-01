@@ -1,0 +1,16 @@
+=== zxic芯片 ===
+1 输入账密登录
+2 downver boot
+3 重启
+4 清配置
+5 downver version
+
+* 2,5可能要用 setenv serverip 192.168.1.100 来设置一下
+
+=== 112z/113z ===
+1 输入账密登录
+2 上传固件
+3 如果是未有uboot(账密登录的): flash 0 0x80020000 0x2000000
+  如果是已有uboot(无需账密的): flash 0 80020000 2000000
+  之后必须完整出现 Write to flash from 80020000 to 0 with 2000000 bytes
+  不能是 Write to flash from 0 to 0 with 0 bytes(此处Write的首字母是大写) , 否则用另一个命令

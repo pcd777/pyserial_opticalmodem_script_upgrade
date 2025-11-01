@@ -1,0 +1,14 @@
+# 协议: Serial
+pyserial==3.5
+# 协议: Xmodem
+xmodem==0.4.7
+# 协议: TFTP
+tftpy==0.8.6
+# 输出处理
+pyte==0.8.2
+# 进程名
+setproctitle==1.3.6
+# bootstrap主题
+ttkbootstrap==1.14.0
+# 声音: <= 3.8
+simpleaudio==1.0.4

@@ -1,0 +1,22 @@
+> 初次环境配置
+    1.确保安装了python3.8或以上版本,并添加了环境变量.
+    2.在此目录下按住Shift键+右键,点击"在此处打开 Powershell 窗口"
+    3.
+        防止安装慢, 可先把pip换合适的源.
+        输入以下命令,等待进度条跑完.
+            pip install -r requirements.txt
+        或者, 根据 requirements.txt 一个一个安装:
+            例: python -m pip install simpleaudio==1.0.4
+        当然也可使用虚拟环境
+
+> 文件说明:
+    根目录 >
+        config.ini: 一些设置
+        core/settings.py: 一些设置
+
+> 文件夹:
+    UpgradeFile: 存放Xmodem文件的目录, 也能给TFTP_sever使用
+    日志: 存放板子输出的目录
+
+# 注意：
+    所有.ini文件暂不能写注释, 因为会消失.
